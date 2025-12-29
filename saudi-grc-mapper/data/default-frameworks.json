@@ -1,0 +1,278 @@
+{
+  "CCC": {
+    "name": "NCA Cloud Cybersecurity Controls",
+    "version": "CCC-2:2024",
+    "color": "#10B981",
+    "icon": "🏛️",
+    "isCustom": false,
+    "description": "National Cybersecurity Authority Cloud Computing Cybersecurity Controls for Cloud Service Providers and Cloud Service Tenants",
+    "domains": {
+      "1": {
+        "name": "Cybersecurity Governance",
+        "subdomains": {
+          "1-1": { "name": "Cybersecurity Roles and Responsibilities", "controls": ["1-1-P-1", "1-1-P-2", "1-1-T-1"] },
+          "1-2": { "name": "Cybersecurity Risk Management", "controls": ["1-2-P-1", "1-2-P-2", "1-2-P-3", "1-2-T-1"] },
+          "1-3": { "name": "Compliance with Standards, Laws, and Regulations", "controls": ["1-3-P-1", "1-3-P-2", "1-3-T-1"] },
+          "1-4": { "name": "Cybersecurity in Human Resources", "controls": ["1-4-P-1", "1-4-P-2", "1-4-T-1"] },
+          "1-5": { "name": "Cybersecurity in Change Management", "controls": ["1-5-P-1", "1-5-P-2"] }
+        }
+      },
+      "2": {
+        "name": "Cybersecurity Defense",
+        "subdomains": {
+          "2-1": { "name": "Asset Management", "controls": ["2-1-P-1", "2-1-P-2", "2-1-P-3", "2-1-T-1"] },
+          "2-2": { "name": "Identity and Access Management", "controls": ["2-2-P-1-1", "2-2-P-1-2", "2-2-P-1-3", "2-2-P-1-4", "2-2-P-1-5", "2-2-P-1-6", "2-2-P-1-7", "2-2-T-1-1", "2-2-T-1-2", "2-2-T-1-3", "2-2-T-1-4"] },
+          "2-3": { "name": "Information System Protection", "controls": ["2-3-P-1-1", "2-3-P-1-2", "2-3-P-1-3", "2-3-P-1-4", "2-3-P-1-5", "2-3-P-1-6", "2-3-P-1-7", "2-3-P-1-8", "2-3-T-1-1", "2-3-T-1-2"] },
+          "2-4": { "name": "Networks Security Management", "controls": ["2-4-P-1-1", "2-4-P-1-2", "2-4-P-1-3", "2-4-P-1-4", "2-4-P-1-5", "2-4-P-1-6", "2-4-T-1-1", "2-4-T-1-2"] },
+          "2-5": { "name": "Mobile Devices Security", "controls": ["2-5-P-1", "2-5-T-1"] },
+          "2-6": { "name": "Data and Information Protection", "controls": ["2-6-P-1-1", "2-6-P-1-2", "2-6-P-1-3", "2-6-P-1-4", "2-6-P-1-5", "2-6-T-1-1", "2-6-T-1-2"] },
+          "2-7": { "name": "Cryptography", "controls": ["2-7-P-1-1", "2-7-P-1-2", "2-7-P-1-3", "2-7-T-1-1"] },
+          "2-8": { "name": "Backup and Recovery Management", "controls": ["2-8-P-1-1", "2-8-P-1-2", "2-8-T-1-1", "2-8-T-1-2"] },
+          "2-9": { "name": "Vulnerabilities Management", "controls": ["2-9-P-1-1", "2-9-P-1-2", "2-9-P-1-3", "2-9-T-1-1"] },
+          "2-10": { "name": "Penetration Testing", "controls": ["2-10-P-1", "2-10-T-1"] },
+          "2-11": { "name": "Event Logs and Monitoring", "controls": ["2-11-P-1-1", "2-11-P-1-2", "2-11-P-1-3", "2-11-P-1-4", "2-11-T-1-1"] },
+          "2-12": { "name": "Incident and Threat Management", "controls": ["2-12-P-1-1", "2-12-P-1-2", "2-12-T-1-1"] },
+          "2-13": { "name": "Physical Security", "controls": ["2-13-P-1-1", "2-13-P-1-2"] },
+          "2-14": { "name": "Web Application Security", "controls": ["2-14-P-1-1", "2-14-P-1-2", "2-14-T-1-1"] },
+          "2-15": { "name": "Key Management", "controls": ["2-15-P-3-1", "2-15-P-3-2", "2-15-P-3-3", "2-15-T-3-1"] },
+          "2-16": { "name": "System Development Security", "controls": ["2-16-P-1-1", "2-16-P-1-2", "2-16-T-1-1"] },
+          "2-17": { "name": "Storage Media Security", "controls": ["2-17-P-1-1", "2-17-T-1-1"] }
+        }
+      },
+      "3": {
+        "name": "Cybersecurity Resilience",
+        "subdomains": {
+          "3-1": { "name": "Business Continuity Management", "controls": ["3-1-P-1-1", "3-1-P-1-2", "3-1-T-1-1"] }
+        }
+      },
+      "4": {
+        "name": "Third-Party Cybersecurity",
+        "subdomains": {
+          "4-1": { "name": "Supply Chain and Third-Party Cybersecurity", "controls": ["4-1-P-1-1", "4-1-P-1-2", "4-1-T-1-1"] }
+        }
+      }
+    },
+    "controlDetails": {
+      "2-2-P-1-1": { "name": "Access Control Policy", "description": "Define and implement access control policies for cloud services and resources" },
+      "2-2-P-1-2": { "name": "Password Requirements", "description": "Implement strong password policies including complexity, length, and rotation requirements" },
+      "2-2-P-1-3": { "name": "Multi-Factor Authentication", "description": "Implement multi-factor authentication for privileged and remote access" },
+      "2-2-P-1-4": { "name": "Privileged Access Management", "description": "Manage and monitor privileged access accounts" },
+      "2-2-P-1-5": { "name": "Access Review", "description": "Conduct periodic reviews of user access rights" },
+      "2-2-P-1-6": { "name": "Session Management", "description": "Implement secure session management controls" },
+      "2-2-P-1-7": { "name": "Least Privilege", "description": "Implement principle of least privilege for all accounts" },
+      "2-4-P-1-1": { "name": "Network Architecture", "description": "Design and implement secure network architecture" },
+      "2-4-P-1-2": { "name": "Network Segmentation", "description": "Implement network segmentation and isolation controls" },
+      "2-4-P-1-3": { "name": "DDoS Protection", "description": "Implement DDoS detection and mitigation capabilities" },
+      "2-4-P-1-4": { "name": "Encryption in Transit", "description": "Encrypt data in transit using approved protocols" },
+      "2-4-P-1-5": { "name": "Firewall Management", "description": "Implement and manage firewall rules and policies" },
+      "2-4-P-1-6": { "name": "Network Monitoring", "description": "Monitor network traffic for security events" },
+      "2-6-P-1-1": { "name": "Data Classification", "description": "Classify data according to sensitivity levels" },
+      "2-6-P-1-2": { "name": "Data Encryption at Rest", "description": "Encrypt sensitive data at rest" },
+      "2-6-P-1-3": { "name": "Data Loss Prevention", "description": "Implement data loss prevention controls" },
+      "2-6-P-1-4": { "name": "Data Access Controls", "description": "Restrict data access based on classification" },
+      "2-6-P-1-5": { "name": "Data Retention", "description": "Implement data retention and disposal policies" },
+      "2-7-P-1-1": { "name": "Encryption Standards", "description": "Use approved cryptographic algorithms and protocols" },
+      "2-7-P-1-2": { "name": "Key Length Requirements", "description": "Use appropriate key lengths for cryptographic operations" },
+      "2-7-P-1-3": { "name": "Certificate Management", "description": "Manage digital certificates throughout their lifecycle" },
+      "2-11-P-1-1": { "name": "Logging Requirements", "description": "Enable comprehensive security logging" },
+      "2-11-P-1-2": { "name": "Log Protection", "description": "Protect logs from unauthorized access and modification" },
+      "2-11-P-1-3": { "name": "Log Encryption", "description": "Encrypt sensitive log data" },
+      "2-11-P-1-4": { "name": "Log Retention", "description": "Retain logs for required periods" },
+      "2-15-P-3-1": { "name": "Key Generation", "description": "Generate cryptographic keys using approved methods" },
+      "2-15-P-3-2": { "name": "Key Protection", "description": "Protect cryptographic keys from unauthorized access" },
+      "2-15-P-3-3": { "name": "Key Rotation", "description": "Rotate cryptographic keys periodically" }
+    }
+  },
+  "ECC": {
+    "name": "NCA Essential Cybersecurity Controls",
+    "version": "ECC-2:2024",
+    "color": "#3B82F6",
+    "icon": "🔷",
+    "isCustom": false,
+    "description": "National Cybersecurity Authority Essential Cybersecurity Controls for organizations in Saudi Arabia",
+    "domains": {
+      "1": {
+        "name": "Cybersecurity Governance",
+        "subdomains": {
+          "1-1": { "name": "Cybersecurity Strategy", "controls": ["1-1-1", "1-1-2"] },
+          "1-2": { "name": "Cybersecurity Management", "controls": ["1-2-1", "1-2-2", "1-2-3"] },
+          "1-3": { "name": "Cybersecurity Policies and Procedures", "controls": ["1-3-1", "1-3-2"] },
+          "1-4": { "name": "Cybersecurity Roles and Responsibilities", "controls": ["1-4-1", "1-4-2"] },
+          "1-5": { "name": "Cybersecurity Risk Management", "controls": ["1-5-1", "1-5-2", "1-5-3"] },
+          "1-6": { "name": "Cybersecurity in Project Management", "controls": ["1-6-1"] },
+          "1-7": { "name": "Compliance with Cybersecurity Standards", "controls": ["1-7-1", "1-7-2"] },
+          "1-8": { "name": "Periodic Review and Audit", "controls": ["1-8-1", "1-8-2"] },
+          "1-9": { "name": "Cybersecurity in Human Resources", "controls": ["1-9-1", "1-9-2", "1-9-3"] },
+          "1-10": { "name": "Cybersecurity Awareness and Training", "controls": ["1-10-1", "1-10-2"] }
+        }
+      },
+      "2": {
+        "name": "Cybersecurity Defense",
+        "subdomains": {
+          "2-1": { "name": "Asset Management", "controls": ["2-1-1", "2-1-2", "2-1-3"] },
+          "2-2": { "name": "Identity and Access Management", "controls": ["2-2-1", "2-2-2", "2-2-3", "2-2-4", "2-2-5"] },
+          "2-3": { "name": "Information System Protection", "controls": ["2-3-1", "2-3-2", "2-3-3", "2-3-4"] },
+          "2-4": { "name": "Email Protection", "controls": ["2-4-1", "2-4-2"] },
+          "2-5": { "name": "Networks Security Management", "controls": ["2-5-1", "2-5-2", "2-5-3", "2-5-4"] },
+          "2-6": { "name": "Mobile Devices Security", "controls": ["2-6-1", "2-6-2"] },
+          "2-7": { "name": "Data and Information Protection", "controls": ["2-7-1", "2-7-2", "2-7-3"] },
+          "2-8": { "name": "Cryptography", "controls": ["2-8-1", "2-8-2", "2-8-3"] },
+          "2-9": { "name": "Backup and Recovery Management", "controls": ["2-9-1", "2-9-2"] },
+          "2-10": { "name": "Vulnerabilities Management", "controls": ["2-10-1", "2-10-2", "2-10-3"] },
+          "2-11": { "name": "Penetration Testing", "controls": ["2-11-1"] },
+          "2-12": { "name": "Event Logs and Monitoring", "controls": ["2-12-1", "2-12-2", "2-12-3"] },
+          "2-13": { "name": "Incident and Threat Management", "controls": ["2-13-1", "2-13-2", "2-13-3"] },
+          "2-14": { "name": "Physical Security", "controls": ["2-14-1", "2-14-2"] },
+          "2-15": { "name": "Web Application Security", "controls": ["2-15-1", "2-15-2"] }
+        }
+      },
+      "3": {
+        "name": "Cybersecurity Resilience",
+        "subdomains": {
+          "3-1": { "name": "Business Continuity Management", "controls": ["3-1-1", "3-1-2"] },
+          "3-2": { "name": "Disaster Recovery", "controls": ["3-2-1", "3-2-2"] }
+        }
+      },
+      "4": {
+        "name": "Third-Party Cybersecurity",
+        "subdomains": {
+          "4-1": { "name": "Third-Party Management", "controls": ["4-1-1", "4-1-2"] },
+          "4-2": { "name": "Cloud Computing and Hosting", "controls": ["4-2-1", "4-2-2"] },
+          "4-3": { "name": "Industrial Control Systems", "controls": ["4-3-1"] }
+        }
+      }
+    },
+    "controlDetails": {
+      "2-2-1": { "name": "Identity Management", "description": "Establish identity management processes and controls" },
+      "2-2-2": { "name": "Authentication Controls", "description": "Implement strong authentication mechanisms" },
+      "2-2-3": { "name": "Access Control", "description": "Implement access control based on business requirements" },
+      "2-2-4": { "name": "Privileged Access", "description": "Manage and monitor privileged access" },
+      "2-2-5": { "name": "Access Review", "description": "Conduct periodic access reviews" },
+      "2-5-1": { "name": "Network Security Architecture", "description": "Design secure network architecture" },
+      "2-5-2": { "name": "Network Segmentation", "description": "Segment networks based on security requirements" },
+      "2-5-3": { "name": "Firewall Management", "description": "Implement and manage firewalls" },
+      "2-5-4": { "name": "Network Monitoring", "description": "Monitor network traffic" },
+      "2-8-1": { "name": "Encryption at Rest", "description": "Encrypt sensitive data at rest" },
+      "2-8-2": { "name": "Encryption in Transit", "description": "Encrypt data in transit" },
+      "2-8-3": { "name": "Key Management", "description": "Manage cryptographic keys securely" },
+      "2-12-1": { "name": "Security Logging", "description": "Enable security logging" },
+      "2-12-2": { "name": "Log Monitoring", "description": "Monitor security logs" },
+      "2-12-3": { "name": "Log Protection", "description": "Protect log integrity" }
+    }
+  },
+  "SAMA": {
+    "name": "SAMA Cyber Security Framework",
+    "version": "v1.0",
+    "color": "#8B5CF6",
+    "icon": "🏦",
+    "isCustom": false,
+    "description": "Saudi Arabian Monetary Authority Cyber Security Framework for financial institutions",
+    "domains": {
+      "1": {
+        "name": "Cyber Security Leadership and Governance",
+        "subdomains": {
+          "1.1": { "name": "Cyber Security Governance", "controls": ["1.1.1", "1.1.2", "1.1.3"] },
+          "1.2": { "name": "Cyber Security Strategy", "controls": ["1.2.1", "1.2.2"] },
+          "1.3": { "name": "Cyber Security Policy", "controls": ["1.3.1", "1.3.2"] }
+        }
+      },
+      "2": {
+        "name": "Cyber Security Risk Management and Compliance",
+        "subdomains": {
+          "2.1": { "name": "Cyber Risk Management", "controls": ["2.1.1", "2.1.2", "2.1.3"] },
+          "2.2": { "name": "Regulatory Compliance", "controls": ["2.2.1", "2.2.2"] }
+        }
+      },
+      "3": {
+        "name": "Cyber Security Operations and Technology",
+        "subdomains": {
+          "3.1": { "name": "Human Resources Security", "controls": ["3.1.1", "3.1.2"] },
+          "3.2": { "name": "Asset Management", "controls": ["3.2.1", "3.2.2", "3.2.3"] },
+          "3.3": { "name": "Identity and Access Management", "controls": ["3.3.1", "3.3.2", "3.3.3", "3.3.4", "3.3.5"] },
+          "3.4": { "name": "Application Security", "controls": ["3.4.1", "3.4.2", "3.4.3"] },
+          "3.5": { "name": "Infrastructure Security", "controls": ["3.5.1", "3.5.2", "3.5.3", "3.5.4", "3.5.5"] },
+          "3.6": { "name": "Cryptography", "controls": ["3.6.1", "3.6.2", "3.6.3"] },
+          "3.7": { "name": "Bring Your Own Device", "controls": ["3.7.1"] },
+          "3.8": { "name": "Secure Disposal", "controls": ["3.8.1"] },
+          "3.9": { "name": "Physical Security", "controls": ["3.9.1", "3.9.2"] },
+          "3.10": { "name": "Security Monitoring", "controls": ["3.10.1", "3.10.2", "3.10.3"] },
+          "3.11": { "name": "Vulnerability Management", "controls": ["3.11.1", "3.11.2"] },
+          "3.12": { "name": "Incident Management", "controls": ["3.12.1", "3.12.2"] }
+        }
+      },
+      "4": {
+        "name": "Third Party Cyber Security",
+        "subdomains": {
+          "4.1": { "name": "Contract and Vendor Management", "controls": ["4.1.1", "4.1.2"] },
+          "4.2": { "name": "Outsourcing", "controls": ["4.2.1"] },
+          "4.3": { "name": "Cloud Computing", "controls": ["4.3.1", "4.3.2"] }
+        }
+      }
+    },
+    "controlDetails": {
+      "3.3.1": { "name": "Access Control Policy", "description": "Define and implement access control policies" },
+      "3.3.2": { "name": "User Access Management", "description": "Manage user access throughout lifecycle" },
+      "3.3.3": { "name": "Strong Authentication", "description": "Implement strong authentication including MFA" },
+      "3.3.4": { "name": "Privileged Access", "description": "Control and monitor privileged access" },
+      "3.3.5": { "name": "Access Review", "description": "Conduct periodic access reviews" },
+      "3.5.1": { "name": "Network Security", "description": "Implement network security controls" },
+      "3.5.2": { "name": "Network Segmentation", "description": "Segment networks appropriately" },
+      "3.5.3": { "name": "Firewall Management", "description": "Manage firewall rules and policies" },
+      "3.5.4": { "name": "System Hardening", "description": "Harden systems according to baselines" },
+      "3.5.5": { "name": "Secure Configuration", "description": "Maintain secure configurations" },
+      "3.6.1": { "name": "Encryption", "description": "Encrypt sensitive data" },
+      "3.6.2": { "name": "Key Management", "description": "Manage cryptographic keys" },
+      "3.6.3": { "name": "Certificate Management", "description": "Manage digital certificates" },
+      "3.10.1": { "name": "Security Logging", "description": "Enable comprehensive logging" },
+      "3.10.2": { "name": "Security Monitoring", "description": "Monitor for security events" },
+      "3.10.3": { "name": "Log Protection", "description": "Protect log integrity" }
+    }
+  },
+  "PDPL": {
+    "name": "Personal Data Protection Law",
+    "version": "2023",
+    "color": "#F59E0B",
+    "icon": "📜",
+    "isCustom": false,
+    "description": "Saudi Arabia Personal Data Protection Law requirements for data protection and privacy",
+    "domains": {
+      "1": {
+        "name": "Data Processing Principles",
+        "subdomains": {
+          "Art.5": { "name": "Lawful Processing", "controls": ["Art.5.1", "Art.5.2"] },
+          "Art.6": { "name": "Consent Requirements", "controls": ["Art.6.1", "Art.6.2"] },
+          "Art.10": { "name": "Data Minimization", "controls": ["Art.10.1"] },
+          "Art.11": { "name": "Purpose Limitation", "controls": ["Art.11.1"] },
+          "Art.12": { "name": "Data Accuracy", "controls": ["Art.12.1"] }
+        }
+      },
+      "2": {
+        "name": "Data Subject Rights",
+        "subdomains": {
+          "Art.13": { "name": "Right to Access", "controls": ["Art.13.1"] },
+          "Art.14": { "name": "Right to Correction", "controls": ["Art.14.1"] },
+          "Art.15": { "name": "Right to Deletion", "controls": ["Art.15.1"] },
+          "Art.16": { "name": "Right to Portability", "controls": ["Art.16.1"] }
+        }
+      },
+      "3": {
+        "name": "Controller Obligations",
+        "subdomains": {
+          "Art.18": { "name": "Security Measures", "controls": ["Art.18.1", "Art.18.2", "Art.18.3"] },
+          "Art.19": { "name": "Breach Notification", "controls": ["Art.19.1", "Art.19.2"] },
+          "Art.20": { "name": "Cross-Border Transfer", "controls": ["Art.20.1", "Art.20.2"] },
+          "Art.21": { "name": "Data Protection Impact Assessment", "controls": ["Art.21.1"] }
+        }
+      }
+    },
+    "controlDetails": {
+      "Art.18.1": { "name": "Technical Security Measures", "description": "Implement appropriate technical measures to protect personal data" },
+      "Art.18.2": { "name": "Organizational Security Measures", "description": "Implement appropriate organizational measures to protect personal data" },
+      "Art.18.3": { "name": "Access Controls for Personal Data", "description": "Restrict access to personal data based on need-to-know" },
+      "Art.19.1": { "name": "Breach Detection", "description": "Implement measures to detect personal data breaches" },
+      "Art.19.2": { "name": "Breach Notification Process", "description": "Notify authorities and affected individuals of breaches" },
+      "Art.20.1": { "name": "Transfer Restrictions", "description": "Ensure adequate protection for cross-border data transfers" },
+      "Art.20.2": { "name": "Transfer Safeguards", "description": "Implement appropriate safeguards for international transfers" }
+    }
+  }
+}
